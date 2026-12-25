@@ -11,4 +11,8 @@ My daily DSA and LeetCode solutions
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0001-two-sum) |
+## Database
+|  |
+| ------- |
+| [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0602-friend-requests-ii-who-has-the-most-friends) |
 <!---LeetCode Topics End-->
