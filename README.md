@@ -15,6 +15,7 @@ My daily DSA and LeetCode solutions
 |  |
 | ------- |
 | [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0602-friend-requests-ii-who-has-the-most-friends) |
+| [0607-sales-person](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0607-sales-person) |
 ## String
 |  |
 | ------- |
