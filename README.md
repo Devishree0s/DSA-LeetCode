@@ -8,6 +8,7 @@ My daily DSA and LeetCode solutions
 | ------- |
 | [0001-two-sum](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0001-two-sum) |
 | [0609-find-duplicate-file-in-system](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0609-find-duplicate-file-in-system) |
+| [0611-valid-triangle-number](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0611-valid-triangle-number) |
 ## Hash Table
 |  |
 | ------- |
@@ -37,4 +38,20 @@ My daily DSA and LeetCode solutions
 |  |
 | ------- |
 | [0606-construct-string-from-binary-tree](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0606-construct-string-from-binary-tree) |
+## Two Pointers
+|  |
+| ------- |
+| [0611-valid-triangle-number](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0611-valid-triangle-number) |
+## Binary Search
+|  |
+| ------- |
+| [0611-valid-triangle-number](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0611-valid-triangle-number) |
+## Greedy
+|  |
+| ------- |
+| [0611-valid-triangle-number](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0611-valid-triangle-number) |
+## Sorting
+|  |
+| ------- |
+| [0611-valid-triangle-number](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0611-valid-triangle-number) |
 <!---LeetCode Topics End-->
