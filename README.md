@@ -30,14 +30,17 @@ My daily DSA and LeetCode solutions
 |  |
 | ------- |
 | [0606-construct-string-from-binary-tree](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0606-construct-string-from-binary-tree) |
+| [0617-merge-two-binary-trees](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0617-merge-two-binary-trees) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0606-construct-string-from-binary-tree](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0606-construct-string-from-binary-tree) |
+| [0617-merge-two-binary-trees](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0617-merge-two-binary-trees) |
 ## Binary Tree
 |  |
 | ------- |
 | [0606-construct-string-from-binary-tree](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0606-construct-string-from-binary-tree) |
+| [0617-merge-two-binary-trees](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0617-merge-two-binary-trees) |
 ## Two Pointers
 |  |
 | ------- |
@@ -54,4 +57,8 @@ My daily DSA and LeetCode solutions
 |  |
 | ------- |
 | [0611-valid-triangle-number](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0611-valid-triangle-number) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0617-merge-two-binary-trees](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0617-merge-two-binary-trees) |
 <!---LeetCode Topics End-->
