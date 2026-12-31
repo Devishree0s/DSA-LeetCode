@@ -9,11 +9,13 @@ My daily DSA and LeetCode solutions
 | [0001-two-sum](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0001-two-sum) |
 | [0609-find-duplicate-file-in-system](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0609-find-duplicate-file-in-system) |
 | [0611-valid-triangle-number](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0611-valid-triangle-number) |
+| [0621-task-scheduler](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0621-task-scheduler) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0001-two-sum) |
 | [0609-find-duplicate-file-in-system](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0609-find-duplicate-file-in-system) |
+| [0621-task-scheduler](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0621-task-scheduler) |
 ## Database
 |  |
 | ------- |
@@ -55,12 +57,22 @@ My daily DSA and LeetCode solutions
 |  |
 | ------- |
 | [0611-valid-triangle-number](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0611-valid-triangle-number) |
+| [0621-task-scheduler](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0621-task-scheduler) |
 ## Sorting
 |  |
 | ------- |
 | [0611-valid-triangle-number](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0611-valid-triangle-number) |
+| [0621-task-scheduler](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0621-task-scheduler) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0617-merge-two-binary-trees](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0617-merge-two-binary-trees) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0621-task-scheduler](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0621-task-scheduler) |
+## Counting
+|  |
+| ------- |
+| [0621-task-scheduler](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0621-task-scheduler) |
 <!---LeetCode Topics End-->
