@@ -10,6 +10,7 @@ My daily DSA and LeetCode solutions
 | [0609-find-duplicate-file-in-system](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0609-find-duplicate-file-in-system) |
 | [0611-valid-triangle-number](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0611-valid-triangle-number) |
 | [0621-task-scheduler](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0621-task-scheduler) |
+| [0622-design-circular-queue](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0622-design-circular-queue) |
 ## Hash Table
 |  |
 | ------- |
@@ -75,4 +76,16 @@ My daily DSA and LeetCode solutions
 |  |
 | ------- |
 | [0621-task-scheduler](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0621-task-scheduler) |
+## Linked List
+|  |
+| ------- |
+| [0622-design-circular-queue](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0622-design-circular-queue) |
+## Design
+|  |
+| ------- |
+| [0622-design-circular-queue](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0622-design-circular-queue) |
+## Queue
+|  |
+| ------- |
+| [0622-design-circular-queue](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0622-design-circular-queue) |
 <!---LeetCode Topics End-->
