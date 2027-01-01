@@ -36,16 +36,19 @@ My daily DSA and LeetCode solutions
 | ------- |
 | [0606-construct-string-from-binary-tree](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0606-construct-string-from-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0617-merge-two-binary-trees) |
+| [0623-add-one-row-to-tree](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0623-add-one-row-to-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0606-construct-string-from-binary-tree](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0606-construct-string-from-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0617-merge-two-binary-trees) |
+| [0623-add-one-row-to-tree](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0623-add-one-row-to-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0606-construct-string-from-binary-tree](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0606-construct-string-from-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0617-merge-two-binary-trees) |
+| [0623-add-one-row-to-tree](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0623-add-one-row-to-tree) |
 ## Two Pointers
 |  |
 | ------- |
@@ -68,6 +71,7 @@ My daily DSA and LeetCode solutions
 |  |
 | ------- |
 | [0617-merge-two-binary-trees](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0617-merge-two-binary-trees) |
+| [0623-add-one-row-to-tree](https://github.com/Devishree0s/DSA-LeetCode/tree/master/0623-add-one-row-to-tree) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
